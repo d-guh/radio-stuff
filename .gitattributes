@@ -1,0 +1,20 @@
+# Global Line Endings
+* text=auto
+
+*.img binary
+
+# Archives/Zips
+*.zip    binary
+*.tar    binary
+*.tar.gz binary
+*.7z     binary
+
+# Images/Docs
+*.jpg  binary
+*.jpeg binary
+*.png  binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.pdf  binary
+*.docx binary
